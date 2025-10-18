@@ -1,0 +1,2 @@
+# yuriyadi-page
+profil-guru
